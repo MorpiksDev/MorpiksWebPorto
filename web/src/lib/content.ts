@@ -9,8 +9,8 @@ export type Localized = Record<Lang, string>;
 export const COMPANY = {
   name: "Morpiks Solutions",
   email: "info@morpiks.com",
-  whatsappDisplay: "+62 813-8499-0143",
-  whatsappHref: "https://wa.me/6281384990143",
+  whatsappDisplay: "+62 858-1053-7138",
+  whatsappHref: "https://wa.me/6285810537138",
   location: "Bogor, Jawa Barat - Indonesia",
 };
 

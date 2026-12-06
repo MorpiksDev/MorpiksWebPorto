@@ -178,11 +178,11 @@ Portfolio and Services jump to their slide. About and Contact jump to their vert
 
 ### 10.3 WhatsApp **[Q24]**
 - Optional secondary CTA in the Contact panel.
-- Number: **+62 813-8499-0143** (`wa.me/6281384990143`).
+- Number: **+62 858-1053-7138** (`wa.me/6285810537138`).
 
 ### 10.4 Contact details
 - Email: info@morpiks.com
-- WhatsApp: +62 813-8499-0143
+- WhatsApp: +62 858-1053-7138
 - Location: Bogor, Jawa Barat - Indonesia
 
 ---
